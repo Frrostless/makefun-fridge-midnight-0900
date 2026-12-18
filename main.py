@@ -1,4 +1,4 @@
-"""One Line: The Fridge at Midnight — revision 2 of five finalists
+"""One Line: The Fridge at Midnight — revision 3 of five finalists
 from a 14-candidate pool across six premise clusters.
 
 Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
@@ -8,8 +8,8 @@ Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 import os
 
 LINE = (
-    "At midnight I cut the cake \"even\" again, which is how one "
-    "slice became a spiral staircase to the plate."
+    "I opened the fridge at midnight and everything inside paused, "
+    "like I'd walked in on the leftovers mid-meeting."
 )
 
 
