@@ -1,5 +1,6 @@
-"""One Line: The Fridge at Midnight — revision 4 of five finalists
-from a 14-candidate pool across six premise clusters.
+"""One Line: The Fridge at Midnight — revision 5 of five finalists
+from a 14-candidate pool across six premise clusters; this is the
+champion (negotiation cluster, dialogue twist, fork punchline).
 
 Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 /output) and prints it.
@@ -8,9 +9,9 @@ Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 import os
 
 LINE = (
-    "At midnight the fridge offered three eras: tonight's rice, "
-    "Tuesday's soup, and a sauce jar old enough to have opinions "
-    "about rent."
+    "At midnight I told the fridge I was only looking, and the "
+    "leftover noodles replied, \"You said that at eleven, and then "
+    "you brought a fork.\""
 )
 
 
